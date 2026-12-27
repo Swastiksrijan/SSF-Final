@@ -15,6 +15,7 @@ const SeoManager = () => {
       '/Team': { title: 'Founder & Volunteer Network | Swastik Srijan Foundation Samiti', description: 'Meet the Founder and community volunteers contributing skills and time to Swastik Srijan Foundation Samiti.', keywords: 'NGO volunteers, Founder, community service, Swastik Srijan Foundation Samiti' },
       '/Journey': { title: 'Our Journey Since 2013 | Swastik Srijan Foundation', description: 'Explore the journey, milestones and social initiatives of Swastik Srijan Foundation Samiti since its establishment in 2013.', keywords: 'NGO journey, NGO history, Swastik Srijan Foundation history, social impact India' },
       '/Humanity&Truth': { title: 'Humanity & Truth | Swastik Srijan Foundation', description: 'Read the values and public-interest philosophy that guide Swastik Srijan Foundation in service, integrity and community development.', keywords: 'humanity, truth, seva, NGO values, social responsibility' },
+      '/FoundersVision': { title: 'Founder’s Vision | Swastik Srijan Foundation', description: 'A vision for self-reliant families and a developed India through rural livelihoods, local enterprise, responsible partnerships and transparent community development.', keywords: 'Founder vision, rural self reliance, livelihoods, CSR partnerships, Rewa, Swastik Srijan Foundation' },
       '/SustainableDevelopment': { title: 'Sustainable Development Model | Swastik Srijan Foundation Samiti', description: 'Discover the Foundation’s long-term model for sustainable community development, responsible partnerships and organisational self-reliance since 2013.', keywords: 'sustainable development, NGO self reliance, social development model, Swastik Srijan Foundation' },
       '/SocialEnterprises': { title: 'Social Enterprises & Livelihoods | Swastik Srijan Foundation Samiti', description: 'Explore proposed social enterprise, livelihood, local supply and production opportunities. Activities will begin only after feasibility and compliance review.', keywords: 'social enterprise, livelihoods, local production, Rewa, sustainable livelihood' },
       '/DevelopmentImpact': { title: 'Impact, Transparency & Reports | Swastik Srijan Foundation Samiti', description: 'Learn how Swastik Srijan Foundation will report project status, budgets, evidence, outcomes and accountability.', keywords: 'NGO transparency, project reporting, social impact, accountability' },
@@ -53,7 +54,7 @@ const SeoManager = () => {
     setMeta('meta[name="keywords"]', meta.keywords);
     setMeta('meta[property="og:title"]', meta.title);
     setMeta('meta[property="og:description"]', meta.description);
-    setMeta('meta[property="og:url"]', `https://swastiksrijan.in${pathname}`);
+    setMeta('meta[property="og:url"]', `https://swastiksrijan.org${pathname}`);
     setMeta('meta[name="twitter:title"]', meta.title);
     setMeta('meta[name="twitter:description"]', meta.description);
 
