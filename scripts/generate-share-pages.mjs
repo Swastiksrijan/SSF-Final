@@ -11,7 +11,7 @@ if (!fs.existsSync(indexPath)) {
   throw new Error('dist/index.html not found. Run vite build before generating share pages.');
 }
 
-const site = 'https://swastiksrijan.in';
+const site = 'https://swastiksrijan.org';
 const homeImage = '/images/hero-main.jpg';
 
 const pages = {
@@ -62,6 +62,7 @@ const pages = {
   '/Campaigns/disability-rehabilitation': ['दिव्यांग, वृद्धजन एवं पुनर्वास | Swastik Srijan Foundation Samiti', 'सम्मान, समावेशन और सहारा देने वाली पहल का साथ दें।', '/images/real/disability-rehabilitation.svg', '/Campaigns#disability-rehabilitation'],
   '/Campaigns/animal-protection': ['पशु-पक्षी संरक्षण | Swastik Srijan Foundation Samiti', 'बेजुबान जीवों की सुरक्षा और देखभाल में सहयोग करें।', '/images/cow-rescue-mission.jpg', '/Campaigns#animal-protection'],
   '/Campaigns/religious-cultural': ['धार्मिक एवं सांस्कृतिक | Swastik Srijan Foundation Samiti', 'संस्कृति, शिक्षा और सद्भाव को आगे बढ़ाने में साथ दें।', '/images/cultural-event-children.jpg', '/Campaigns#religious-cultural'],
+  '/FoundersVision': ['Founder’s Vision | Swastik Srijan Foundation', 'A vision for self-reliant families and a developed India through rural livelihoods, local enterprise, responsible partnerships and transparent community development.', '/Teams_Images/ramesh_pandey.jpg?v=4'],
   '/BharatVikasModel': ['Bharat Vikas Model | Swastik Srijan Foundation', 'A long-term vision for integrated education, skills, agriculture, research, health, technology and sustainable development, beginning with a Rewa-first approach.', 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2200&q=85'],
   '/UpcomingProjects': ['Upcoming Projects | Swastik Srijan Foundation', 'Discover planned initiatives across education, health, livelihoods and community development.', '/images/real/dreams-taking-flight.png'],
   '/LearningHub': ['SSF Learning Hub | Swastik Srijan Foundation', 'Access learning, training and educational resources from Swastik Srijan Foundation.', '/images/learningHub.png'],
